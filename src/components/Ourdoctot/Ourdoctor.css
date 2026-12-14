@@ -1,0 +1,71 @@
+
+/* Doctors Section */
+
+.doctors-section {
+  padding: 100px 0;
+  background-color: #fff8f6;
+}
+
+.doctors-list {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.doctor-profile {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 25px;
+  margin-bottom: 20px;
+  background-color: #fff;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.doctor-profile:hover {
+  transform: translateX(8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.doctor-profile img {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.doctor-profile h4 {
+  color: #49383d;
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.doctor-profile span {
+  color: #c17c8d;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.doctor-profile p {
+  color: #817278;
+  font-size: 14px;
+  margin: 8px 0 0;
+}
+
+@media (max-width: 576px) {
+  .doctor-profile {
+    gap: 18px;
+    padding: 18px;
+  }
+
+  .doctor-profile img {
+    width: 85px;
+    height: 85px;
+  }
+
+  .doctor-profile h4 {
+    font-size: 17px;
+  }
+}
