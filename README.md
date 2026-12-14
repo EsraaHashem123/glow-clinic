@@ -2,6 +2,10 @@
 
 Glow Clinic is a skincare and beauty website built with React. It allows users to explore skincare products, learn about the clinic's services, and shop for beauty products.
 
+## 🌐 Live Demo
+
+[View Glow Clinic](https://glow-clinic-eqxp.vercel.app)
+
 ## 📸 Project Preview
 
 ![Glow Clinic Homepage](Images/screenshots/home.png)
